@@ -1,0 +1,51 @@
+# CLAUDE.md – Site Les Délices de Nini
+
+Contexte permanent pour Claude Code. À lire avant toute intervention sur ce dépôt.
+
+## Le projet en bref
+
+Site vitrine **exclusivement informatif** pour **Les Délices de Nini**, pâtisserie-chocolaterie artisanale.
+Domaine : `lesdelicesdenini.fr` (OVH → DNS Cloudflare). Mainteneur : Lucas Thimonier.
+
+Attention au nom : c'est **Nini**, pas « Mimi » (coquille d'un ancien flyer et de certains titres).
+
+Documents de référence (sources de vérité) :
+- `docs/cahier-des-charges.md` : exigences fonctionnelles, direction artistique, palette, structure des pages, architecture.
+- `docs/plan-action.md` : avancement par phase. **Le mettre à jour** (✅ / ⏳ / ⬜) à la fin de chaque tâche significative.
+
+## Règles impératives (ne jamais enfreindre)
+
+- Aucune commande en ligne, aucun panier, aucun paiement, aucun compte client, aucune réservation.
+- **Aucun formulaire de contact.** Les commandes se font **uniquement par téléphone** : le site l'indique clairement et guide vers un appel (liens `tel:`).
+- **Ne jamais inventer** d'informations sur l'entreprise (histoire, produits, tarifs, allergènes, infos légales, SIRET, adresse…). Utiliser des contenus provisoires clairement marqués (`[À COMPLÉTER]`) et faciles à remplacer.
+- Aucun cookie non essentiel : pas d'intégration Google Maps (carte statique + lien itinéraire), mesure d'audience uniquement via Cloudflare Web Analytics (sans cookies).
+- Aucune fonctionnalité serveur : pas d'API, pas de base de données.
+
+## Stack technique
+
+- Next.js en **export statique** (`output: 'export'`, sortie dans `out/`), React, TypeScript, Tailwind CSS, Lucide Icons, animations légères (CSS ou Framer Motion).
+- Images optimisées **au build** (WebP, tailles multiples) : l'optimisation à la volée de Next.js n'existe pas en export statique. Sources dans le dépôt ≈ 2000 px de large maximum.
+- Contenus centralisés dans des fichiers de données typés (produits, catégories, tarifs, allergènes, disponibilités, annonces, contact) pour une modification simple, et une future intégration d'un CMS Git (Decap CMS ou TinaCMS).
+- Hébergement : **Cloudflare Workers – Static Assets** (pas Cloudflare Pages), service du dossier `out/` sans script Worker.
+- Déploiement : push sur `main` = production ; autres branches = URL de prévisualisation pour validation par Nini.
+
+## Direction artistique (résumé)
+
+Univers doux, artisanal, gourmand, légèrement premium. Fonds clairs (blanc crème), formes arrondies, ombres légères, taches aquarelle et feuillage avec parcimonie. Rien qui ressemble à un site marchand ou à un template générique.
+
+- Accent : corail `#DF8178` (bouton « Appeler », manuscrit, survols).
+- Texte courant : brun chocolat `#49332D` ou anthracite `#404040` (jamais corail ni pastel sur fond clair).
+- Vert principal **à trancher** : turquoise `#92C9CA` ou sauge `#8DB8A6`.
+- Typos : titres Playfair Display ou Cormorant Garamond ; textes Lato ou Poppins ; manuscrite proche du logo avec parcimonie.
+- Palette complète et détails : `docs/cahier-des-charges.md`.
+
+Éléments communs : téléphone cliquable dans l'en-tête et le pied de page, bouton « Appeler » fixe en corail sur mobile, bandeau d'annonce activable.
+
+## Façon de travailler
+
+- Langue : français pour le contenu, les commits et les échanges.
+- Travailler sur une branche par fonctionnalité, ouvrir une pull request vers `main` ; ne pas pousser directement sur `main` sans accord de Lucas.
+- Avant de proposer une PR : `npm run build` doit passer (export statique sans erreur) et le lint doit être propre.
+- Accessibilité : contrastes vérifiés (WCAG AA), textes alternatifs, navigation clavier.
+- Ne jamais committer de secrets (tokens Cloudflare, identifiants) : utiliser les secrets GitHub.
+- Décisions en attente (ne pas trancher seul) : vert principal, police manuscrite, affichage de la section Pâtisseries.
