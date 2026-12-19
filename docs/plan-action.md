@@ -18,9 +18,10 @@ Légende : ✅ fait · ⏳ en cours · ⬜ à faire · 👤 à fournir par Nini
 
 **Comptes**
 - ✅ Compte Cloudflare créé (⬜ vérifier la double authentification et les codes de secours)
-- ⏳ Créer un compte ou une organisation GitHub dédiée + double authentification
-- ⏳ Créer le dépôt privé et y placer le contexte (`CLAUDE.md`, `docs/`)
-- ⬜ Donner à Claude l'accès au dépôt (application GitHub de Claude, limitée à ce dépôt)
+- ✅ Dépôt `MantaLow/lesdelicesdenini` créé avec le contexte (`CLAUDE.md`, `docs/`), double authentification active (19/12/2026)
+- ✅ Application GitHub de Claude installée ; règle de protection de `main` (pull request obligatoire, ni suppression ni force push)
+- ⏳ Passage du dépôt en public (nécessaire pour que la protection de `main` soit appliquée en offre gratuite)
+- ⬜ Plus tard : transférer le dépôt vers une organisation au nom de Nini
 - ⬜ Ouvrir un document d'accès (identifiants, propriétaires, procédure de récupération)
 
 **E-mail (Zimbra OVH)**
@@ -52,12 +53,13 @@ Bloquant pour la suite : le logo, les photos et les informations légales.
 
 ## Phase 2 – Fondations techniques
 
-- ⬜ Initialiser le projet Next.js + TypeScript + Tailwind CSS en export statique
-- ⬜ Définir l'arborescence (pages, composants, données, images)
-- ⬜ Créer les fichiers de données et leur schéma (produits, catégories, tarifs, annonces, contact)
-- ⬜ Mettre en place l'optimisation des images au build (WebP, tailles multiples)
-- ⬜ Configurer Cloudflare Workers Static Assets et le déploiement automatique depuis GitHub
-- ⬜ Mettre en ligne une page d'attente « Bientôt en ligne » sur le domaine (valide toute la chaîne)
+- ✅ Initialiser le projet Next.js 16 + TypeScript + Tailwind CSS 4 en export statique
+- ✅ Définir l'arborescence (pages, composants, données, images)
+- ✅ Créer les fichiers de données et leur schéma (`src/types/contenu.ts`, `src/data/`) — contenus réels à fournir (phase 1)
+- ✅ Mettre en place l'optimisation des images au build (`scripts/optimiser-images.mjs` : WebP 480/960/1440/2000 px)
+- ✅ Configurer Cloudflare Workers Static Assets (`wrangler.jsonc`)
+- ⬜ Brancher Workers Builds sur GitHub dans le tableau de bord Cloudflare (voir `docs/deploiement.md`)
+- ⏳ Page d'attente « Bientôt en ligne » développée (non indexée) ; reste à la mettre en ligne sur le domaine
 
 ## Phase 3 – Design system
 

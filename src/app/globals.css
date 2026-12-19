@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/*
+ * Tokens provisoires (phase 2). Le design system complet arrive en phase 3.
+ * Le vert principal (turquoise #92C9CA ou sauge #8DB8A6) n'est pas encore tranché :
+ * il n'est volontairement pas utilisé ici.
+ */
+@theme {
+  /* Couleurs issues du logo */
+  --color-corail: #df8178;
+  --color-turquoise: #92c9ca;
+  --color-vert-eau: #a7d3bb;
+  --color-peche: #e6a28d;
+  --color-anthracite: #404040;
+
+  /* Palette du site */
+  --color-creme: #faf7f2;
+  --color-rose-clair: #f2e0e2;
+  --color-rose-poudre: #d49ca2;
+  --color-vert-pastel: #dcebe3;
+  --color-chocolat: #49332d;
+  /* Texte sur fond corail : contraste 5,0 (le chocolat #49332d n’atteint que 4,2) */
+  --color-chocolat-fonce: #3a2824;
+
+  /* Typographies (auto-hébergées, aucune requête vers Google Fonts) */
+  --font-titre: "Playfair Display Variable", Georgia, serif;
+  --font-texte: "Lato", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+
+  body {
+    background-color: var(--color-creme);
+    color: var(--color-chocolat);
+    font-family: var(--font-texte);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-chocolat);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

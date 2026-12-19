@@ -1,0 +1,18 @@
+{
+  // Hébergement Cloudflare Workers – Static Assets (sans script Worker).
+  // Le build (`npm run build`) produit `out/`, que Cloudflare sert tel quel.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "lesdelicesdenini",
+  "compatibility_date": "2026-12-01",
+  // URL de prévisualisation pour chaque version (branches autres que main),
+  // à partager avec Nini avant publication.
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "directory": "./out",
+    // /creations sert out/creations.html, sans .html visible dans l'URL
+    "html_handling": "auto-trailing-slash",
+    // Les URL inconnues affichent out/404.html avec un statut 404
+    "not_found_handling": "404-page"
+  }
+}
