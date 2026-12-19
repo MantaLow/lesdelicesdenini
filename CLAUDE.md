@@ -29,6 +29,16 @@ Documents de référence (sources de vérité) :
 - Hébergement : **Cloudflare Workers – Static Assets** (pas Cloudflare Pages), service du dossier `out/` sans script Worker.
 - Déploiement : push sur `main` = production ; autres branches = URL de prévisualisation pour validation par Nini.
 
+## Arborescence
+
+- `src/app/` : pages (App Router). Pas de route dynamique sans `generateStaticParams`, pas de Server Action, de cookies, de redirections ni de headers Next (incompatibles avec l'export statique).
+- `src/components/` : composants réutilisables.
+- `src/types/contenu.ts` : schéma des contenus ; `src/data/` : contenus (une valeur `null` = pas encore fournie, ne pas la remplir au hasard) ; `src/lib/contenu.ts` : accès aux données.
+- `images/sources/` : photos originales ; `scripts/optimiser-images.mjs` les convertit en WebP au build (`public/images/generees/` et `src/generated/` sont générés, non versionnés). Afficher une image avec `<ImageOptimisee>`, pas `next/image`.
+- Polices auto-hébergées via `@fontsource` (aucune requête vers Google Fonts).
+- `wrangler.jsonc` : configuration Cloudflare ; `docs/deploiement.md` : procédure.
+- Next.js 16 : avant d'utiliser une API Next, vérifier la doc dans `node_modules/next/dist/docs/` (voir `AGENTS.md`).
+
 ## Direction artistique (résumé)
 
 Univers doux, artisanal, gourmand, légèrement premium. Fonds clairs (blanc crème), formes arrondies, ombres légères, taches aquarelle et feuillage avec parcimonie. Rien qui ressemble à un site marchand ou à un template générique.

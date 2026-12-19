@@ -27,3 +27,7 @@ Thumbs.db
 next-env.d.ts
 .vscode/
 .idea/
+
+# Images générées au build
+public/images/generees/
+src/generated/
