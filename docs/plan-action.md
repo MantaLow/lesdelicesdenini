@@ -75,12 +75,12 @@ Menu : **Accueil · Nos créations · Contact**
 - ⬜ **Contact** : téléphone, créneaux, e-mail, zone de retrait, horaires, réseaux, carte statique. Aucun formulaire.
 - ✅ Docs du dépôt alignées sur ce plan
 
-Méthode : branche par fonctionnalité → URL d'aperçu Cloudflare → fusion dans `main`. Tant que `SITE_OUVERT` vaut `false` (`src/config/mise-en-ligne.ts`), la production affiche la page d'attente ; le site complet reste visible sur les URL d'aperçu (branches autres que `main`).
+Méthode : branche par fonctionnalité → URL d'aperçu Cloudflare → fusion dans `main`. Adresse d'aperçu permanente à partager avec Nini : https://apercu-lesdelicesdenini.thimonierlucas69.workers.dev (branche `apercu`, réalignée sur `main` à chaque fusion par `.github/workflows/apercu.yml`). Tant que `SITE_OUVERT` vaut `false` (`src/config/mise-en-ligne.ts`), la production affiche la page d'attente ; le site complet reste visible sur les URL d'aperçu (branches autres que `main`).
 
-## Étape 5 – Pages obligatoires ⬜
+## Étape 5 – Pages obligatoires ⏳
 
-- ⬜ Mentions légales (éditeur, SIRET, hébergeur Cloudflare…)
-- ⬜ Politique de confidentialité (aucune donnée collectée)
+- ⏳ Mentions légales (`/mentions-legales`) : page créée, hébergeur Cloudflare renseigné ; 👤 identité, adresse, téléphone, immatriculation (RNE/RCS), TVA éventuelle, directeur de la publication à saisir dans `src/data/mentions-legales.ts`
+- ⏳ Politique de confidentialité (`/confidentialite`) : page créée (aucun formulaire, aucun cookie, données techniques Cloudflare, droits RGPD) ; 👤 durée de conservation des échanges e-mail/téléphone à préciser
 - ✅ Liens dans le pied de page (`/mentions-legales`, `/confidentialite`)
 
 ## Étape 6 – Référencement ⬜
