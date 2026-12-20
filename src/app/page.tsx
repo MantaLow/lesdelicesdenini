@@ -27,11 +27,15 @@ export default function PageAccueil() {
   return (
     <main>
       {/* ---------- Haut de page ---------- */}
-      <section className="relative isolate overflow-hidden">
+      {/* Haut de page + présentation partagent le même fond : les taches aquarelle
+          se fondent d'une section à l'autre au lieu d'être coupées. */}
+      <div className="relative isolate overflow-x-clip">
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
           <div className="absolute -right-20 top-0 h-[22rem] w-[22rem] rounded-full bg-turquoise/40 blur-3xl md:right-10 md:h-[30rem] md:w-[36rem]" />
-          <div className="absolute -bottom-24 -left-28 h-80 w-[26rem] rounded-full bg-peche/25 blur-3xl" />
+          <div className="absolute -left-28 top-[26rem] h-80 w-[26rem] rounded-full bg-peche/25 blur-3xl md:top-[24rem]" />
         </div>
+
+      <section>
 
         <div className="mx-auto grid max-w-7xl items-center gap-6 px-5 pb-12 pt-7 md:grid-cols-2 md:gap-12 md:px-10 md:pb-24 md:pt-18">
           {/* Vignettes rondes (au-dessus du texte sur mobile) */}
@@ -71,7 +75,13 @@ export default function PageAccueil() {
       {/* ---------- Présentation ---------- */}
       <section className="mx-auto grid max-w-7xl items-center gap-6 px-5 pb-14 text-center md:grid-cols-12 md:gap-10 md:px-10 md:pb-24 md:text-left">
         <div className="flex justify-center md:col-span-4">
-          <Vignette image={accueil.presentation.photo} taille="h-44 w-44 md:h-72 md:w-72" sizes="(min-width: 768px) 300px, 176px" />
+          <div className="relative md:pb-14 md:pr-14">
+            <Vignette image={accueil.presentation.photo} taille="h-44 w-44 md:h-72 md:w-72" sizes="(min-width: 768px) 300px, 176px" />
+            {/* Seconde vignette : ordinateur uniquement (la version mobile reste inchangée) */}
+            <div className="absolute bottom-0 right-0 hidden md:block">
+              <Vignette image={accueil.presentation.photoSecondaire} taille="h-40 w-40" sizes="160px" />
+            </div>
+          </div>
         </div>
         <div className="flex flex-col gap-3 md:col-span-8">
           <p className="font-manuscrite text-[1.75rem] text-brique md:text-3xl">{accueil.presentation.accroche}</p>
@@ -83,6 +93,7 @@ export default function PageAccueil() {
           </p>
         </div>
       </section>
+      </div>
 
       {/* ---------- Catégories ---------- */}
       <section className="bg-vert-pastel px-5 py-12 md:px-10 md:py-20">

@@ -22,6 +22,7 @@ export const accueil = {
     /** `null` = texte pas encore fourni par Nini. */
     texte: null as string | null,
     photo: img("paris-brest-et-saint-honore.jpg", "Paris-Brest et Saint-Honoré"),
+    photoSecondaire: img("boules-chocolat-fleuries.jpg", "Boules en chocolat décorées de fleurs"),
   },
 
   /** Cartes « Que vais-je vous préparer ? » (pages créées dans le lot 1). */

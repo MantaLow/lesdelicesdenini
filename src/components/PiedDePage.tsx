@@ -36,7 +36,7 @@ export function PiedDePage() {
           <a href={`mailto:${contact.email}`} className="hover:underline">
             {contact.email}
           </a>
-          <span>{contact.adresse ?? `Zone de retrait ${A_COMPLETER}`}</span>
+          {contact.adresse && <span>{contact.adresse}</span>}
           {contact.instagram || contact.facebook ? (
             <span className="flex gap-4">
               {contact.instagram && <a href={contact.instagram} className="hover:underline">Instagram</a>}
