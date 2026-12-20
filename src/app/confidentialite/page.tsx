@@ -57,7 +57,10 @@ export default function Confidentialite() {
           commande) servent uniquement à vous répondre et à préparer votre commande. Elles ne sont ni vendues ni
           transmises à des tiers. La messagerie <strong>{contact.email}</strong> est hébergée par OVHcloud.
         </p>
-        <p>Durée de conservation : {A_COMPLETER}</p>
+        <p>
+          Durée de conservation : ces informations sont conservées le temps nécessaire pour vous répondre et
+          traiter votre commande, puis elles sont supprimées.
+        </p>
       </SectionTexte>
 
       <SectionTexte titre="Liens vers les réseaux sociaux">
