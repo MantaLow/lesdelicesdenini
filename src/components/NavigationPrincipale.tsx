@@ -11,12 +11,18 @@ interface Props {
   onNaviguer?: () => void;
 }
 
-export function NavigationPrincipale({ className = "", vertical = false, onNaviguer }: Props) {
+export function NavigationPrincipale({
+  className = "",
+  vertical = false,
+  onNaviguer,
+}: Props) {
   const chemin = usePathname();
 
   return (
     <nav aria-label="Menu principal" className={className}>
-      <ul className={vertical ? "flex flex-col gap-1" : "flex items-center gap-9"}>
+      <ul
+        className={vertical ? "flex flex-col gap-1" : "flex items-center gap-9"}
+      >
         {liensMenu.map(({ href, libelle }) => {
           const actif = href === "/" ? chemin === "/" : chemin.startsWith(href);
           return (

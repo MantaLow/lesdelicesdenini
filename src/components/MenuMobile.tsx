@@ -11,7 +11,8 @@ export function MenuMobile() {
 
   useEffect(() => {
     if (!ouvert) return;
-    const fermerAvecEchap = (e: KeyboardEvent) => e.key === "Escape" && setOuvert(false);
+    const fermerAvecEchap = (e: KeyboardEvent) =>
+      e.key === "Escape" && setOuvert(false);
     document.addEventListener("keydown", fermerAvecEchap);
     return () => document.removeEventListener("keydown", fermerAvecEchap);
   }, [ouvert]);
@@ -26,7 +27,11 @@ export function MenuMobile() {
         onClick={() => setOuvert((o) => !o)}
         className="flex h-11 w-11 items-center justify-center rounded-xl border-2 border-chocolat"
       >
-        {ouvert ? <X aria-hidden="true" className="h-6 w-6" /> : <Menu aria-hidden="true" className="h-6 w-6" />}
+        {ouvert ? (
+          <X aria-hidden="true" className="h-6 w-6" />
+        ) : (
+          <Menu aria-hidden="true" className="h-6 w-6" />
+        )}
       </button>
 
       <div

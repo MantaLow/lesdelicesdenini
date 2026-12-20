@@ -12,7 +12,11 @@ export function PiedDePage() {
       <div className="mx-auto grid max-w-7xl gap-10 px-5 py-12 text-center md:grid-cols-3 md:px-10 md:text-left">
         <div className="flex flex-col items-center gap-3 md:items-start">
           <div className="flex h-28 w-28 items-center justify-center rounded-full bg-creme">
-            <ImageOptimisee image={logo} sizes="112px" className="h-[6.25rem] w-[6.25rem] object-contain" />
+            <ImageOptimisee
+              image={logo}
+              sizes="112px"
+              className="h-[6.25rem] w-[6.25rem] object-contain"
+            />
           </div>
           <p className="leading-relaxed">
             Pâtisserie &amp; chocolats artisanaux
@@ -21,7 +25,10 @@ export function PiedDePage() {
           </p>
         </div>
 
-        <nav aria-label="Pied de page" className="flex flex-col items-center gap-3 md:items-start">
+        <nav
+          aria-label="Pied de page"
+          className="flex flex-col items-center gap-3 md:items-start"
+        >
           <h2 className="font-titre text-xl font-bold">Le site</h2>
           {liensMenu.map(({ href, libelle }) => (
             <Link key={href} href={href} className="hover:underline">
@@ -39,8 +46,16 @@ export function PiedDePage() {
           {contact.adresse && <span>{contact.adresse}</span>}
           {contact.instagram || contact.facebook ? (
             <span className="flex gap-4">
-              {contact.instagram && <a href={contact.instagram} className="hover:underline">Instagram</a>}
-              {contact.facebook && <a href={contact.facebook} className="hover:underline">Facebook</a>}
+              {contact.instagram && (
+                <a href={contact.instagram} className="hover:underline">
+                  Instagram
+                </a>
+              )}
+              {contact.facebook && (
+                <a href={contact.facebook} className="hover:underline">
+                  Facebook
+                </a>
+              )}
             </span>
           ) : (
             <span>Instagram · Facebook {A_COMPLETER}</span>
@@ -52,8 +67,12 @@ export function PiedDePage() {
         <span>© {contact.nomCommercial}</span>
         {/* Pages à créer à l'étape 5 du plan d'action */}
         <div className="flex gap-6">
-          <Link href="/mentions-legales" className="hover:underline">Mentions légales</Link>
-          <Link href="/confidentialite" className="hover:underline">Confidentialité</Link>
+          <Link href="/mentions-legales" className="hover:underline">
+            Mentions légales
+          </Link>
+          <Link href="/confidentialite" className="hover:underline">
+            Confidentialité
+          </Link>
         </div>
       </div>
     </footer>

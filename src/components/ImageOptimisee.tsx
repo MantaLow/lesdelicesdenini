@@ -2,7 +2,11 @@ import manifeste from "@/generated/images.json";
 import type { ImageRef } from "@/types/contenu";
 
 type Variante = { largeur: number; src: string };
-type EntreeManifeste = { largeur: number; hauteur: number; variantes: Variante[] };
+type EntreeManifeste = {
+  largeur: number;
+  hauteur: number;
+  variantes: Variante[];
+};
 
 const images = manifeste as Record<string, EntreeManifeste>;
 
@@ -19,7 +23,12 @@ interface Props {
  * Image responsive en WebP, générée au build par scripts/optimiser-images.mjs.
  * Le navigateur choisit la taille adaptée à l'écran grâce à `srcset`.
  */
-export function ImageOptimisee({ image, sizes = "100vw", className, prioritaire = false }: Props) {
+export function ImageOptimisee({
+  image,
+  sizes = "100vw",
+  className,
+  prioritaire = false,
+}: Props) {
   const entree = images[image.fichier];
   if (!entree) {
     throw new Error(

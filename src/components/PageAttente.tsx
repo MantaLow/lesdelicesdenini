@@ -10,7 +10,10 @@ export function PageAttente() {
   return (
     <main className="relative isolate flex flex-1 items-center justify-center overflow-hidden px-6 py-16">
       {/* Taches aquarelle décoratives */}
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 -z-10"
+      >
         <div className="absolute -left-24 -top-24 h-80 w-80 rounded-full bg-rose-clair opacity-80 blur-3xl" />
         <div className="absolute -bottom-28 -right-20 h-96 w-96 rounded-full bg-vert-pastel opacity-90 blur-3xl" />
         <div className="absolute right-1/4 top-10 h-40 w-40 rounded-full bg-peche/25 blur-3xl" />

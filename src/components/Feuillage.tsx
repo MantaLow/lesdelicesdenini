@@ -8,7 +8,12 @@ export function Feuillage({ className }: { className?: string }) {
       focusable="false"
       fill="none"
     >
-      <path d="M8 12 H152" stroke="var(--color-vert-eau)" strokeWidth="1.5" strokeLinecap="round" />
+      <path
+        d="M8 12 H152"
+        stroke="var(--color-vert-eau)"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+      />
       {[28, 52, 76, 100, 124].map((x, i) => (
         <g key={x}>
           <ellipse
