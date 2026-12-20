@@ -16,14 +16,19 @@ interface Props {
 export function Telephone({ libelle, className, icone = true }: Props) {
   const contenu = (
     <>
-      {icone && <Phone aria-hidden="true" className="h-[1.1em] w-[1.1em] shrink-0" />}
+      {icone && (
+        <Phone aria-hidden="true" className="h-[1.1em] w-[1.1em] shrink-0" />
+      )}
       <span>{libelle ?? contact.telephone ?? "[TÉLÉPHONE]"}</span>
     </>
   );
 
   if (!contact.telephone) {
     return (
-      <span className={className} title="Numéro de téléphone pas encore renseigné">
+      <span
+        className={className}
+        title="Numéro de téléphone pas encore renseigné"
+      >
         {contenu}
       </span>
     );

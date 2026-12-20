@@ -28,7 +28,10 @@ export function EnTete() {
           {contact.telephone && (
             <Telephone icone={false} className="font-bold" />
           )}
-          <Telephone libelle="Appeler" className={`${classesBoutonCorail} px-5 py-3`} />
+          <Telephone
+            libelle="Appeler"
+            className={`${classesBoutonCorail} px-5 py-3`}
+          />
         </div>
 
         <MenuMobile />

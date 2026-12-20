@@ -13,8 +13,8 @@ Légende : ✅ fait · ⏳ en cours · ⬜ à faire · 👤 à fournir ou valide
 
 - **Production** (https://lesdelicesdenini.fr) : page d'attente « Bientôt en ligne », tant que `SITE_OUVERT = false` (`src/config/mise-en-ligne.ts`).
 - **Aperçu permanent** (à partager avec Nini) : https://apercu-lesdelicesdenini.thimonierlucas69.workers.dev — branche `apercu`, réalignée sur `main` après chaque fusion (`.github/workflows/apercu.yml`).
-- **Construit :** style du site, page de bienvenue, mentions légales, politique de confidentialité.
-- **Prochaine étape :** Nos créations, Chocolats, Pâtisseries, Contact.
+- **Construit :** style du site, les 5 pages du lot 1 (Bienvenue, Nos créations, Chocolats, Pâtisseries, Contact), mentions légales, confidentialité, 404, favicon.
+- **Prochaine étape :** contenus de Nini (produits, textes, réseaux), puis référencement et vérifications.
 
 ---
 
@@ -53,24 +53,26 @@ Reçus : ✅ logo (781 px, détouré) · ✅ 24 photos (PR #8) · ✅ informatio
 Retenu le 20/12/2026 : couleurs « Aquarelle douce » (turquoise `#92C9CA`), mise en page « carnet artisanal » avec vignettes rondes, polices Fraunces / Nunito Sans / Caveat. Tokens : `src/app/globals.css`.
 
 - ✅ En-tête, menu mobile, pied de page, bouton « Appeler » fixe, bandeau d'annonce, gabarit `PageTexte`
-- ⬜ Favicon (batteur du logo)
-- ⬜ Carte produit
-- ⬜ Page 404 aux couleurs du site
+- ✅ Favicon et icône Apple (batteur du logo)
+- ✅ Carte produit, en-tête de page, galerie de réalisations, encart « Commander »
+- ✅ Page 404 aux couleurs du site
 
-## Étape 4 – Lot 1 : 5 premières pages ⏳
+## Étape 4 – Lot 1 : 5 premières pages ✅ (contenus provisoires)
 
 ```
 /                        Bienvenue          ✅ (PR #10, #11)
-/creations               Nos créations      ⬜
-/creations/chocolats     Chocolats          ⬜
-/creations/patisseries   Pâtisseries        ⬜
-/contact                 Contact            ⬜
+/creations               Nos créations      ✅ (PR #17)
+/creations/chocolats     Chocolats          ✅ (PR #17)
+/creations/patisseries   Pâtisseries        ✅ (PR #17)
+/contact                 Contact            ✅ (PR #17)
 ```
 
 - ✅ Bienvenue : vignettes rondes, présentation (double vignette), cartes catégories, « Quelques douceurs », encart téléphone. Contenus provisoires : présentation, descriptions des catégories
-- ⬜ Nos créations : deux cartes illustrées
-- ⬜ Chocolats / Pâtisseries : fiches produits (photos réelles, contenus provisoires marqués en attendant la liste)
-- ⬜ Contact : téléphone, e-mail, créneaux, réseaux ; pas de zone de retrait sauf demande de Nini ; aucun formulaire
+- ✅ Nos créations : deux grandes cartes illustrées
+- ✅ Chocolats : « La carte » (5 produits du cahier des charges, fiches provisoires : description, formats et prix, allergènes) + « Quelques réalisations » (8 photos)
+- ✅ Pâtisseries : « La carte » en attente de la liste de Nini + « Quelques réalisations » (16 photos)
+- ✅ Contact : téléphone mis en avant, créneaux (à compléter), e-mail, réseaux (à compléter) ; ni adresse ni formulaire
+- Les photos ne sont rattachées à aucun produit précis (pas d'invention) : à faire quand Nini indiquera quelle photo correspond à quel produit
 
 ## Étape 5 – Pages obligatoires ✅
 
@@ -105,10 +107,9 @@ Retenu le 20/12/2026 : couleurs « Aquarelle douce » (turquoise `#92C9CA`), mis
 ## Prochaines actions
 
 1. Message récapitulatif à Nini (étape 2) avec le lien d'aperçu
-2. Nos créations, Chocolats, Pâtisseries, Contact
-3. Favicon, page 404
-4. Intégration des contenus de Nini
-5. Référencement, vérifications, ouverture
+2. Intégration des contenus de Nini (produits, présentation, descriptions, réseaux, créneaux)
+3. Référencement (étape 6)
+4. Vérifications, puis ouverture
 
 ## Décisions
 
