@@ -1,0 +1,26 @@
+name: Aperçu
+
+# Après chaque mise à jour de main, la branche « apercu » est alignée sur main.
+# Cloudflare construit alors le site complet (hors mode attente) à une adresse fixe,
+# à partager avec Nini : https://apercu-lesdelicesdenini.thimonierlucas69.workers.dev
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apercu
+  cancel-in-progress: true
+
+jobs:
+  aligner-apercu:
+    name: Aligner la branche apercu sur main
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Pousser main vers apercu
+        run: git push --force origin HEAD:refs/heads/apercu
