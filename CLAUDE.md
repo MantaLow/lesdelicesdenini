@@ -28,6 +28,7 @@ Documents de référence (sources de vérité) :
 - Contenus centralisés dans des fichiers de données typés (produits, catégories, tarifs, allergènes, disponibilités, annonces, contact) pour une modification simple, et une future intégration d'un CMS Git (Decap CMS ou TinaCMS).
 - Hébergement : **Cloudflare Workers – Static Assets** (pas Cloudflare Pages), service du dossier `out/` sans script Worker.
 - Déploiement : push sur `main` = production ; autres branches = URL de prévisualisation pour validation par Nini.
+- Tant que `SITE_OUVERT` vaut `false` (`src/config/mise-en-ligne.ts`), le build de `main` (variable `WORKERS_CI_BRANCH` de Workers Builds) produit la page d'attente « Bientôt en ligne » ; les autres branches et le local produisent le site complet. Ne pas passer `SITE_OUVERT` à `true` sans accord de Lucas.
 
 ## Arborescence
 

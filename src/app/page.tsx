@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Phone } from "lucide-react";
 import { ImageOptimisee } from "@/components/ImageOptimisee";
 import { Telephone, classesBoutonCorail } from "@/components/Telephone";
+import { modeAttente } from "@/config/mise-en-ligne";
 import { accueil } from "@/data/accueil";
 import { categories } from "@/data/categories";
 import { A_COMPLETER, type ImageRef } from "@/types/contenu";
@@ -19,6 +20,9 @@ function Vignette({ image, taille, sizes, prioritaire = false }: { image: ImageR
 }
 
 export default function PageAccueil() {
+  // En production avant ouverture, le layout affiche la page d'attente : rien à rendre ici.
+  if (modeAttente) return null;
+
   const cartes = accueil.categories.map((c) => ({
     ...c,
     categorie: categories.find((cat) => cat.slug === c.slug),
