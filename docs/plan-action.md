@@ -1,126 +1,126 @@
 # Plan d'action – Site Les Délices de Nini
 
-Dernière mise à jour : 20/12/2026
+Dernière mise à jour : 20/12/2026 (soir)
 
-Légende : ✅ fait · ⏳ en cours · ⬜ à faire · 👤 à fournir par Nini
+Légende : ✅ fait · ⏳ en cours · ⬜ à faire · 👤 à fournir ou valider par Nini
 
 > Copie de travail du plan tenu dans le projet Claude « Site web les délices de Nini ».
-> Les détails de configuration e-mail/DNS (identifiants, enregistrements exacts) restent dans le document d'accès, hors dépôt.
+> Les détails de configuration e-mail/DNS et les identifiants restent dans le document d'accès, hors dépôt.
 
 ---
 
-## La logique du plan
+## État actuel
 
-1. **Infrastructure** (domaine, hébergement, e-mail) → fait.
-2. **Contenus de Nini** (photos, textes, logo) → à récupérer, en parallèle.
-3. **Style du site** (couleurs, polices, éléments communs) → avant les pages.
-4. **Lot 1 : 5 premières pages** → montrées à Nini via l'URL d'aperçu, puis corrigées.
-5. **Pages obligatoires** (mentions légales, confidentialité) → condition de l'ouverture.
-6. **Ouverture** d'une première version, petite mais propre.
-7. **Agrandissements** (Tarifs, Galerie, Notre histoire…) → après l'ouverture.
+- **Production** (https://lesdelicesdenini.fr) : page d'attente « Bientôt en ligne », tant que `SITE_OUVERT = false` (`src/config/mise-en-ligne.ts`).
+- **Aperçu permanent** (à partager avec Nini) : https://apercu-lesdelicesdenini.thimonierlucas69.workers.dev — branche `apercu`, réalignée sur `main` après chaque fusion (`.github/workflows/apercu.yml`).
+- **Construit :** style du site, page de bienvenue, mentions légales, politique de confidentialité.
+- **Prochaine étape :** Nos créations, Chocolats, Pâtisseries, Contact.
 
 ---
 
-## Étape 1 – Infrastructure ✅ (presque terminée)
+## Étape 1 – Infrastructure ✅
 
-- ✅ Domaine `lesdelicesdenini.fr` (OVH), DNS et hébergement Cloudflare, e-mail `contact@lesdelicesdenini.fr`
-- ✅ Next.js en export statique, déploiement Workers Builds, page d'attente en ligne (PR #2)
-- ⬜ Vérifier la titularité du domaine et activer le renouvellement automatique
+- ✅ Domaine (OVH), DNS / HTTPS / hébergement Cloudflare, e-mail `contact@lesdelicesdenini.fr`
+- ✅ Next.js en export statique, Workers Builds, contrôles GitHub
+- ✅ Interrupteur `SITE_OUVERT` (PR #12) et aperçu permanent (PR #13)
+- ⬜ Titularité du domaine et renouvellement automatique
 - ⬜ Double authentification Cloudflare et codes de secours
-- ⏳ Configurer la boîte mail sur les appareils de Nini
-- ⬜ Document d'accès (hors dépôt, qui est public)
+- ⏳ Boîte mail sur les appareils de Nini
+- ⬜ Document d'accès (hors dépôt)
 - ⬜ Vérifier les enregistrements mail dans Cloudflare
-- ⬜ Décider du sort de l'URL `workers.dev` de production
+- ⬜ Sort de l'URL `workers.dev` de production (l'aperçu doit rester actif)
 
 ## Étape 2 – Contenus de Nini 👤
 
-1. 👤 Logo : fichier d'origine ou PNG transparent ≥ 2000 px
-2. 👤 Coordonnées : téléphone, créneaux d'appel, zone de retrait, horaires, Instagram, Facebook
-3. 👤 Informations légales : statut, SIRET, adresse officielle, responsable de publication
-4. 👤 Produits chocolats et pâtisseries : noms, descriptions, conditionnements, prix, allergènes, saisons
-5. 👤 Photos des créations
-6. 👤 Textes « Notre histoire »
+Reçus : ✅ logo (781 px, détouré) · ✅ 24 photos (PR #8) · ✅ informations légales · ✅ téléphone · ✅ e-mail
 
-## Étape 3 – Style du site ⏳
+À demander, par priorité :
+1. 👤 Produits chocolats et pâtisseries (nom, description, conditionnements, prix indicatifs, allergènes, saison)
+2. 👤 Présentation de Nini (2-3 phrases) → `src/data/accueil.ts`
+3. 👤 Description des catégories Chocolats et Pâtisseries → `src/data/categories.ts`
+4. 👤 Liens Instagram et Facebook → `src/data/contact.ts`
+5. 👤 Créneaux d'appel ; horaires et lieu de retrait seulement si elle le souhaite
+6. 👤 Logo en meilleure qualité (fichier d'origine ou PNG transparent ≥ 2000 px)
+7. 👤 Textes « Notre histoire » (plus tard)
 
-**Style retenu le 20/12/2026** (parmi 5 propositions) :
-- **Couleurs** (proposition 1 « Aquarelle douce ») : crème `#FAF7F2`, turquoise `#92C9CA` (vert principal), vert d'eau `#DCEBE3`, corail `#DF8178` (boutons, texte `#3A2824` dessus), rose clair `#F2E0E2`, brun chocolat `#49332D` (texte), brique `#B5534A` (manuscrit, petits textes corail)
-- **Mise en page** (proposition 5 « Carnet artisanal ») : pointillés, cartes à bord brun avec ombre décalée, encadrés en pointillés ; photos en **vignettes rondes** (proposition 1)
-- **Polices** (proposition 5) : Fraunces (titres), Nunito Sans (textes), Caveat (manuscrit)
+À faire valider :
+- 👤 Accroches manuscrites et légendes de l'accueil
+- 👤 « Ni vendues ni transmises à des tiers » (confidentialité) ; « l'aspect peut varier » (mentions légales)
+- 👤 SIREN à vérifier sur l'annuaire des entreprises ; accord pour la publication de l'adresse
 
-- ✅ Vert principal : turquoise
-- ✅ Polices : Fraunces, Nunito Sans, Caveat (auto-hébergées via `@fontsource`)
-- ✅ Tokens dans `src/app/globals.css`
-- ⏳ Logo provisoire : logo actuel détouré (`images/sources/logo/logo-rond.png`) ; favicon ⬜
-- ✅ En-tête, menu mobile, pied de page, bouton « Appeler » fixe sur mobile, bandeau d'annonce
-- ⬜ Carte produit, titre de section
-- ⬜ Harmoniser la page 404
+## Étape 3 – Style du site ✅
+
+Retenu le 20/12/2026 : couleurs « Aquarelle douce » (turquoise `#92C9CA`), mise en page « carnet artisanal » avec vignettes rondes, polices Fraunces / Nunito Sans / Caveat. Tokens : `src/app/globals.css`.
+
+- ✅ En-tête, menu mobile, pied de page, bouton « Appeler » fixe, bandeau d'annonce, gabarit `PageTexte`
+- ⬜ Favicon (batteur du logo)
+- ⬜ Carte produit
+- ⬜ Page 404 aux couleurs du site
 
 ## Étape 4 – Lot 1 : 5 premières pages ⏳
 
 ```
-/                        Bienvenue (accueil)
-/creations               Nos créations : 2 cartes → Chocolats / Pâtisseries
-/creations/chocolats     Chocolats
-/creations/patisseries   Pâtisseries
-/contact                 Contact
+/                        Bienvenue          ✅ (PR #10, #11)
+/creations               Nos créations      ⬜
+/creations/chocolats     Chocolats          ⬜
+/creations/patisseries   Pâtisseries        ⬜
+/contact                 Contact            ⬜
 ```
 
-Menu : **Accueil · Nos créations · Contact**
-
-- ⏳ **Bienvenue** : codée sur `lot-1-pages` (vignettes rondes, présentation, cartes catégories, « Quelques douceurs », encart « Un petit coup de fil… »). Contenus de `src/data/accueil.ts`.
-- ⬜ **Nos créations** : deux cartes illustrées
-- ⬜ **Chocolats** : produits (photo, nom, description, conditionnements, prix indicatif, allergènes, disponibilité)
-- ⬜ **Pâtisseries** : même modèle
-- ⬜ **Contact** : téléphone, créneaux, e-mail, zone de retrait, horaires, réseaux, carte statique. Aucun formulaire.
-- ✅ Docs du dépôt alignées sur ce plan
-
-Méthode : branche par fonctionnalité → URL d'aperçu Cloudflare → fusion dans `main`. Adresse d'aperçu permanente à partager avec Nini : https://apercu-lesdelicesdenini.thimonierlucas69.workers.dev (branche `apercu`, réalignée sur `main` à chaque fusion par `.github/workflows/apercu.yml`). Tant que `SITE_OUVERT` vaut `false` (`src/config/mise-en-ligne.ts`), la production affiche la page d'attente ; le site complet reste visible sur les URL d'aperçu (branches autres que `main`).
+- ✅ Bienvenue : vignettes rondes, présentation (double vignette), cartes catégories, « Quelques douceurs », encart téléphone. Contenus provisoires : présentation, descriptions des catégories
+- ⬜ Nos créations : deux cartes illustrées
+- ⬜ Chocolats / Pâtisseries : fiches produits (photos réelles, contenus provisoires marqués en attendant la liste)
+- ⬜ Contact : téléphone, e-mail, créneaux, réseaux ; pas de zone de retrait sauf demande de Nini ; aucun formulaire
 
 ## Étape 5 – Pages obligatoires ✅
 
-- ✅ Mentions légales (`/mentions-legales`) : éditrice Manon Thimonier (EI, micro-entreprise sans TVA), adresse, téléphone, SIREN/RNE, directrice de la publication et hébergeur renseignés le 20/12/2026
-- ⏳ Politique de confidentialité (`/confidentialite`) : page créée (aucun formulaire, aucun cookie, données techniques Cloudflare, droits RGPD) ; durée de conservation des échanges validée le 20/12/2026
-- ✅ Liens dans le pied de page (`/mentions-legales`, `/confidentialite`)
+- ✅ Mentions légales (PR #13, #15) — données dans `src/data/mentions-legales.ts`
+- ✅ Politique de confidentialité (PR #13, #14)
 
 ## Étape 6 – Référencement ⬜
 
-- ⬜ Titres et descriptions par page, Open Graph, données structurées « commerce local »
-- ⬜ Sitemap, robots.txt, textes alternatifs
-- ⬜ Cloudflare Web Analytics (sans cookies)
+- ⬜ Titres/descriptions par page, Open Graph, données structurées « commerce local », sitemap, robots.txt
+- ⬜ Cloudflare Web Analytics (et mise à jour de la page Confidentialité)
 
-## Étape 7 – Vérifications avant ouverture ⬜
+## Étape 7 – Vérifications ⬜
 
-- ⬜ Responsive, navigateurs (Chrome, Safari iPhone, Firefox, Edge), Lighthouse
-- ⬜ Liens `tel:` sur mobile, aucun cookie, relecture par Nini
+- ⬜ Responsive, navigateurs, Lighthouse, liens `tel:`, aucun « [À COMPLÉTER] », relecture par Nini
 
 ## Étape 8 – Ouverture ⬜
 
-- ⬜ Ouvrir le site : `SITE_OUVERT = true` dans `src/config/mise-en-ligne.ts` et retirer `robots: noindex` dans `layout.tsx`
-- ⬜ Google Search Console, Google Business Profile, liens sur les réseaux
-- ⬜ HSTS après vérification ; DMARC en `p=quarantine` à partir de mi-janvier 2027
+- ⬜ `SITE_OUVERT = true` et retrait de `robots: noindex` — **décision de Lucas**
+- ⬜ Search Console, Google Business Profile, liens sur les réseaux
+- ⬜ HSTS ; DMARC en `p=quarantine` à partir de mi-janvier 2027
 
 ## Étape 9 – Agrandissements ⬜
 
-- ⬜ Autres catégories (pâtes à tartiner, confiseries, saisonnier, vanille)
-- ⬜ Notre histoire, Galerie, Tarifs (page dédiée ou prix sur les fiches)
-- ⬜ Finitions visuelles, catalogues saisonniers
+- ⬜ Autres catégories, Notre histoire, Galerie, Tarifs, finitions visuelles, catalogues saisonniers
 
 ## Étape 10 – Autonomie de Nini ⬜
 
-- ⬜ Document d'accès, fiche « Comment demander une modification »
-- ⬜ Éventuellement CMS Git (Decap ou TinaCMS)
-- ⬜ Transfert du dépôt vers une organisation au nom de Nini
+- ⬜ Document d'accès, fiche « Comment demander une modification », éventuel CMS, transfert du dépôt
 
 ---
+
+## Prochaines actions
+
+1. Message récapitulatif à Nini (étape 2) avec le lien d'aperçu
+2. Nos créations, Chocolats, Pâtisseries, Contact
+3. Favicon, page 404
+4. Intégration des contenus de Nini
+5. Référencement, vérifications, ouverture
 
 ## Décisions
 
 | Décision | État |
 |---|---|
-| Vert principal | ✅ Turquoise (20/12/2026) |
-| Polices | ✅ Fraunces / Nunito Sans / Caveat (20/12/2026) |
-| Page Pâtisseries | Affichée dans le lot 1 ; à masquer si Nini n'en propose pas |
+| Vert principal | ✅ Turquoise |
+| Polices | ✅ Fraunces / Nunito Sans / Caveat |
+| Mise en page | ✅ Carnet artisanal + vignettes rondes |
+| Production avant ouverture | ✅ Page d'attente via `SITE_OUVERT` |
+| Zone de retrait | ✅ Retirée ; à réintroduire seulement sur demande |
+| Page Pâtisseries | Affichée ; à masquer si Nini n'en propose pas |
 | Autres catégories | Pages séparées ou regroupées (étape 9) |
 | Tarifs | Page dédiée ou prix sur les fiches (étape 9) |
-| URL `workers.dev` | Garder ou désactiver |
+| URL `workers.dev` de production | Garder ou désactiver |
+| Date d'ouverture | À fixer |
