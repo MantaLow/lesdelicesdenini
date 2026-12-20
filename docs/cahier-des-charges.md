@@ -79,7 +79,7 @@ Solution de repli : détourage du JPEG actuel (qualité moindre).
 - Vert pastel clair : `#DCEBE3`
 - Corail (accent, issu du logo) : `#DF8178`
 
-**À valider sur la première maquette :** aligner le vert principal du site sur le turquoise du logo (`#92C9CA`) plutôt que sur le vert sauge (`#8DB8A6`), les deux verts risquant de jurer côte à côte.
+**Décision du 20/12/2026 :** le vert principal est le **turquoise du logo `#92C9CA`** (le sauge est abandonné). Palette retenue : crème `#FAF7F2`, turquoise `#92C9CA`, vert d'eau `#DCEBE3`, corail `#DF8178`, rose clair `#F2E0E2`, brun chocolat `#49332D`, et brique `#B5534A` pour le manuscrit et les petits textes corail (le corail n'est pas assez contrasté pour du texte).
 
 L'accent mauve envisagé précédemment est abandonné (absent du logo officiel).
 
@@ -89,9 +89,14 @@ Privilégier les fonds clairs, les contrastes doux et les touches de couleurs pa
 
 ### Typographie
 
-- Titres : Playfair Display ou Cormorant Garamond.
-- Textes : Lato ou Poppins.
-- Éléments décoratifs : typographie manuscrite élégante, proche du lettrage du logo, utilisée avec parcimonie.
+**Retenue le 20/12/2026 :**
+- Titres : **Fraunces**.
+- Textes : **Nunito Sans**.
+- Touches manuscrites : **Caveat**, avec parcimonie.
+
+### Mise en page retenue
+
+Style « carnet artisanal » : fond crème façon papier, séparateurs en pointillés, cartes à bord brun avec ombre décalée, encadré « commander » en pointillés, petites notes manuscrites. Les photos sont présentées en **vignettes rondes** bordées de blanc.
 
 ### Identité visuelle
 
@@ -104,6 +109,14 @@ Privilégier les fonds clairs, les contrastes doux et les touches de couleurs pa
 - Éviter les interfaces trop chargées ou trop commerciales.
 
 ## 3. Structure du site
+
+### Premier lot de pages (décision du 20/12/2026)
+
+- **Page de bienvenue** (`/`).
+- **Page catégories** (`/creations`) qui renvoie vers **Chocolats** (`/creations/chocolats`) et **Pâtisseries** (`/creations/patisseries`).
+- **Page Contact** (`/contact`).
+
+Menu du premier lot : Accueil · Nos créations · Contact. Les autres pages ci-dessous viennent dans un second temps.
 
 ### Éléments communs à toutes les pages
 

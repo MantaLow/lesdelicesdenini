@@ -1,35 +1,45 @@
 @import "tailwindcss";
 
 /*
- * Tokens provisoires (phase 2). Le design system complet arrive en phase 3.
- * Le vert principal (turquoise #92C9CA ou sauge #8DB8A6) n'est pas encore tranché :
- * il n'est volontairement pas utilisé ici.
+ * Design system – style retenu le 20/12/2026 :
+ * couleurs de la proposition 1 « Aquarelle douce »,
+ * mise en page et polices de la proposition 5 « Carnet artisanal ».
  */
 @theme {
   /* Couleurs issues du logo */
-  --color-corail: #df8178;
-  --color-turquoise: #92c9ca;
+  --color-corail: #df8178; /* boutons uniquement (jamais du texte sur fond clair) */
+  --color-turquoise: #92c9ca; /* vert principal */
   --color-vert-eau: #a7d3bb;
   --color-peche: #e6a28d;
   --color-anthracite: #404040;
 
   /* Palette du site */
   --color-creme: #faf7f2;
+  --color-papier: #fffdf9; /* fond des cartes et encadrés */
   --color-rose-clair: #f2e0e2;
-  --color-rose-poudre: #d49ca2;
   --color-vert-pastel: #dcebe3;
-  --color-chocolat: #49332d;
-  /* Texte sur fond corail : contraste 5,0 (le chocolat #49332d n’atteint que 4,2) */
+  --color-chocolat: #49332d; /* texte courant */
+  --color-chocolat-doux: #6b5650; /* texte secondaire (contraste 6,4 sur crème) */
+  /* Texte sur fond corail : contraste 5,0 (le chocolat #49332d n'atteint que 4,2) */
   --color-chocolat-fonce: #3a2824;
+  /* Corail lisible pour le texte manuscrit et les liens (contraste 4,6 sur crème) */
+  --color-brique: #b5534a;
+  --color-pointilles: #e0d3c2;
 
   /* Typographies (auto-hébergées, aucune requête vers Google Fonts) */
-  --font-titre: "Playfair Display Variable", Georgia, serif;
-  --font-texte: "Lato", system-ui, sans-serif;
+  --font-titre: "Fraunces Variable", Georgia, serif;
+  --font-texte: "Nunito Sans Variable", system-ui, sans-serif;
+  --font-manuscrite: "Caveat", "Segoe Script", cursive;
+
+  /* Ombre « carnet » : décalée, sans flou */
+  --shadow-carnet: 6px 6px 0 var(--color-chocolat);
+  --shadow-vignette: 0 14px 30px rgb(73 51 45 / 0.16);
 }
 
 @layer base {
   html {
     color-scheme: light;
+    scroll-behavior: smooth;
   }
 
   body {
@@ -46,6 +56,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
   *,
   *::before,
   *::after {

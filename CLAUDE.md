@@ -45,8 +45,9 @@ Univers doux, artisanal, gourmand, légèrement premium. Fonds clairs (blanc cr�
 
 - Accent : corail `#DF8178` (bouton « Appeler », manuscrit, survols).
 - Texte courant : brun chocolat `#49332D` ou anthracite `#404040` (jamais corail ni pastel sur fond clair).
-- Vert principal **à trancher** : turquoise `#92C9CA` ou sauge `#8DB8A6`.
-- Typos : titres Playfair Display ou Cormorant Garamond ; textes Lato ou Poppins ; manuscrite proche du logo avec parcimonie.
+- Vert principal : **turquoise `#92C9CA`** (décidé le 20/12/2026). Brique `#B5534A` pour le texte manuscrit et les petits textes « corail ».
+- Typos (décidées le 20/12/2026) : titres **Fraunces**, textes **Nunito Sans**, manuscrite **Caveat** avec parcimonie.
+- Mise en page « carnet artisanal » : pointillés, cartes à bord brun avec ombre décalée (`shadow-carnet`), photos en vignettes rondes bordées de blanc.
 - Palette complète et détails : `docs/cahier-des-charges.md`.
 
 Éléments communs : téléphone cliquable dans l'en-tête et le pied de page, bouton « Appeler » fixe en corail sur mobile, bandeau d'annonce activable.
@@ -58,4 +59,4 @@ Univers doux, artisanal, gourmand, légèrement premium. Fonds clairs (blanc cr�
 - Avant de proposer une PR : `npm run build` doit passer (export statique sans erreur) et le lint doit être propre.
 - Accessibilité : contrastes vérifiés (WCAG AA), textes alternatifs, navigation clavier.
 - Ne jamais committer de secrets (tokens Cloudflare, identifiants) : utiliser les secrets GitHub.
-- Décisions en attente (ne pas trancher seul) : vert principal, police manuscrite, affichage de la section Pâtisseries.
+- Décisions en attente (ne pas trancher seul) : voir le tableau « Décisions » de `docs/plan-action.md`.
