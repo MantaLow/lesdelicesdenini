@@ -44,6 +44,7 @@ Bloquant pour la suite : le logo, les photos et les informations légales.
 
 - 👤 Logo : fichier source, ou PNG transparent ≥ 2000 px, éléments séparés et nom de la police
 - 👤 Photos des créations (chocolats, confiseries, pots, vanille, pâtisseries)
+  - ⏳ 24 photos reprises des stories Instagram (chocolats et pâtisseries) dans `images/sources/galerie/`, référencées dans `src/data/galerie.ts` ; manquent confiseries, pots et vanille, et des photos d'origine en meilleure qualité si possible
 - 👤 Liste des produits : noms, descriptions, conditionnements, tarifs, allergènes, saisonnalité
 - 👤 Pâtisseries réellement proposées (sinon section masquée)
 - 👤 Textes « Notre histoire » : parcours, passion, méthodes, valeurs

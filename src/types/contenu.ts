@@ -95,3 +95,9 @@ export interface Contact {
   instagram: string | null;
   facebook: string | null;
 }
+
+export interface PhotoGalerie {
+  image: ImageRef;
+  /** Slug de la catégorie, utilisé pour les filtres de la galerie. */
+  categorie: string;
+}

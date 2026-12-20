@@ -1,8 +1,9 @@
 import { annonce } from "@/data/annonces";
 import { categories } from "@/data/categories";
 import { contact } from "@/data/contact";
+import { galerie } from "@/data/galerie";
 import { produits } from "@/data/produits";
-import type { Annonce, Categorie, Produit } from "@/types/contenu";
+import type { Annonce, Categorie, PhotoGalerie, Produit } from "@/types/contenu";
 
 export { contact };
 
@@ -13,6 +14,12 @@ export function categoriesVisibles(): Categorie[] {
 
 export function produitsDeCategorie(slug: string): Produit[] {
   return produits.filter((p) => p.categorie === slug);
+}
+
+/** Photos de la galerie dont la catégorie est visible (les autres restent en attente). */
+export function photosGalerie(): PhotoGalerie[] {
+  const visibles = new Set(categoriesVisibles().map((c) => c.slug));
+  return galerie.filter((p) => visibles.has(p.categorie));
 }
 
 export function produitsMisEnAvant(): Produit[] {
