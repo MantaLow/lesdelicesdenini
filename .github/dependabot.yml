@@ -11,6 +11,13 @@ updates:
       dependances:
         patterns: ["*"]
         update-types: [minor, patch]
+    # Pas de saut de version majeure automatique pour TypeScript et les types Node :
+    # TypeScript 7 casse le build, et @types/node doit suivre la version de Node (.nvmrc = 22).
+    ignore:
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
     open-pull-requests-limit: 5
     commit-message:
       prefix: "deps"
