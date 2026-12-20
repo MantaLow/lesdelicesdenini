@@ -2,26 +2,25 @@
  * Informations légales de l'éditeur du site (loi LCEN, art. 6 III).
  * Liste des mentions : https://entreprendre.service-public.gouv.fr/vosdroits/F37351
  *
- * Les champs à `null` n'ont pas encore été fournis par Nini : ne pas les remplir au hasard.
- * Ils s'affichent « [À COMPLÉTER] » sur la page. Le site ne doit pas être ouvert au public
- * (SITE_OUVERT) tant qu'ils ne sont pas renseignés.
+ * Informations fournies le 20/12/2026 (micro-entreprise, pas de TVA).
+ * Un champ à `null` s'affiche « [À COMPLÉTER] » ; ne pas le remplir au hasard.
  */
 export const editeur = {
   /**
    * Entreprise individuelle / micro-entreprise : « Prénom Nom, entrepreneur individuel (EI) ».
    * Société : dénomination sociale.
    */
-  identite: null as string | null,
+  identite: "Manon Thimonier, entrepreneure individuelle (EI)" as string | null,
   /** Société uniquement : forme juridique et capital (ex. « SARL au capital de … € »). Laisser `null` sinon. */
   formeEtCapital: null as string | null,
   /** Adresse du siège ou de domiciliation. */
-  adresse: null as string | null,
+  adresse: "6 impasse du 11 Novembre 1918, 69540 Irigny" as string | null,
   /** Numéro d'immatriculation : RNE pour une activité artisanale (et/ou RCS). */
-  immatriculation: null as string | null,
+  immatriculation: "SIREN 928 099 621 – Registre national des entreprises (RNE)" as string | null,
   /** Numéro de TVA intracommunautaire, si l'entreprise y est assujettie. */
-  numeroTva: null as string | null,
+  numeroTva: null as string | null, // micro-entreprise non assujettie à la TVA
   /** Directeur ou directrice de la publication (prénom et nom). */
-  directeurPublication: null as string | null,
+  directeurPublication: "Manon Thimonier" as string | null,
 };
 
 /** Hébergeur du site (informations publiques de Cloudflare, vérifiées le 20/12/2026). */
