@@ -80,7 +80,7 @@ Méthode : branche par fonctionnalité → URL d'aperçu Cloudflare → fusion d
 ## Étape 5 – Pages obligatoires ⏳
 
 - ⏳ Mentions légales (`/mentions-legales`) : page créée, hébergeur Cloudflare renseigné ; 👤 identité, adresse, téléphone, immatriculation (RNE/RCS), TVA éventuelle, directeur de la publication à saisir dans `src/data/mentions-legales.ts`
-- ⏳ Politique de confidentialité (`/confidentialite`) : page créée (aucun formulaire, aucun cookie, données techniques Cloudflare, droits RGPD) ; 👤 durée de conservation des échanges e-mail/téléphone à préciser
+- ⏳ Politique de confidentialité (`/confidentialite`) : page créée (aucun formulaire, aucun cookie, données techniques Cloudflare, droits RGPD) ; durée de conservation des échanges validée le 20/12/2026
 - ✅ Liens dans le pied de page (`/mentions-legales`, `/confidentialite`)
 
 ## Étape 6 – Référencement ⬜
