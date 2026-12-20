@@ -77,9 +77,9 @@ Menu : **Accueil · Nos créations · Contact**
 
 Méthode : branche par fonctionnalité → URL d'aperçu Cloudflare → fusion dans `main`. Adresse d'aperçu permanente à partager avec Nini : https://apercu-lesdelicesdenini.thimonierlucas69.workers.dev (branche `apercu`, réalignée sur `main` à chaque fusion par `.github/workflows/apercu.yml`). Tant que `SITE_OUVERT` vaut `false` (`src/config/mise-en-ligne.ts`), la production affiche la page d'attente ; le site complet reste visible sur les URL d'aperçu (branches autres que `main`).
 
-## Étape 5 – Pages obligatoires ⏳
+## Étape 5 – Pages obligatoires ✅
 
-- ⏳ Mentions légales (`/mentions-legales`) : page créée, hébergeur Cloudflare renseigné ; 👤 identité, adresse, téléphone, immatriculation (RNE/RCS), TVA éventuelle, directeur de la publication à saisir dans `src/data/mentions-legales.ts`
+- ✅ Mentions légales (`/mentions-legales`) : éditrice Manon Thimonier (EI, micro-entreprise sans TVA), adresse, téléphone, SIREN/RNE, directrice de la publication et hébergeur renseignés le 20/12/2026
 - ⏳ Politique de confidentialité (`/confidentialite`) : page créée (aucun formulaire, aucun cookie, données techniques Cloudflare, droits RGPD) ; durée de conservation des échanges validée le 20/12/2026
 - ✅ Liens dans le pied de page (`/mentions-legales`, `/confidentialite`)
 

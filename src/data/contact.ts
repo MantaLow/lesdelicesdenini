@@ -6,7 +6,7 @@ import type { Contact } from "@/types/contenu";
  */
 export const contact: Contact = {
   nomCommercial: "Les Délices de Nini",
-  telephone: null, // [À COMPLÉTER] numéro de commande
+  telephone: "06 40 99 47 43",
   email: "contact@lesdelicesdenini.fr",
   creneauxAppel: [], // [À COMPLÉTER]
   horaires: [], // [À COMPLÉTER]
