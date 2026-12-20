@@ -75,7 +75,7 @@ Menu : **Accueil · Nos créations · Contact**
 - ⬜ **Contact** : téléphone, créneaux, e-mail, zone de retrait, horaires, réseaux, carte statique. Aucun formulaire.
 - ✅ Docs du dépôt alignées sur ce plan
 
-Méthode : branche `lot-1-pages` → URL d'aperçu Cloudflare → retours de Nini → fusion dans `main` après validation. La page d'attente reste en production d'ici là.
+Méthode : branche par fonctionnalité → URL d'aperçu Cloudflare → fusion dans `main`. Tant que `SITE_OUVERT` vaut `false` (`src/config/mise-en-ligne.ts`), la production affiche la page d'attente ; le site complet reste visible sur les URL d'aperçu (branches autres que `main`).
 
 ## Étape 5 – Pages obligatoires ⬜
 
@@ -96,7 +96,7 @@ Méthode : branche `lot-1-pages` → URL d'aperçu Cloudflare → retours de Nin
 
 ## Étape 8 – Ouverture ⬜
 
-- ⬜ Remplacer la page d'attente (retirer `robots: noindex` dans `layout.tsx`)
+- ⬜ Ouvrir le site : `SITE_OUVERT = true` dans `src/config/mise-en-ligne.ts` et retirer `robots: noindex` dans `layout.tsx`
 - ⬜ Google Search Console, Google Business Profile, liens sur les réseaux
 - ⬜ HSTS après vérification ; DMARC en `p=quarantine` à partir de mi-janvier 2027
 
