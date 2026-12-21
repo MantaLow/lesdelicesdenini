@@ -1,10 +1,11 @@
-import { Mail, Phone } from "lucide-react";
+import { Mail } from "lucide-react";
 import { Feuillage } from "@/components/Feuillage";
-import { contact, lienTelephone } from "@/lib/contenu";
+import { contact } from "@/lib/contenu";
 
 /**
  * Page d'attente « Bientôt en ligne ».
  * Elle valide toute la chaîne (GitHub → build → Cloudflare → domaine) avant le vrai site.
+ * Pas de numéro de téléphone ici : on ne prend pas encore de commandes via le site.
  */
 export function PageAttente() {
   return (
@@ -41,15 +42,6 @@ export function PageAttente() {
         </p>
 
         <div className="mt-10 flex flex-col items-center gap-4">
-          {contact.telephone && (
-            <a
-              href={lienTelephone(contact.telephone)}
-              className="inline-flex items-center gap-2 rounded-full bg-corail px-6 py-3 font-bold text-chocolat-fonce shadow-sm transition hover:brightness-105"
-            >
-              <Phone aria-hidden="true" className="h-5 w-5" />
-              Commander par téléphone : {contact.telephone}
-            </a>
-          )}
           <a
             href={`mailto:${contact.email}`}
             className="inline-flex items-center gap-2 text-chocolat underline decoration-corail decoration-2 underline-offset-4 transition hover:decoration-chocolat"
