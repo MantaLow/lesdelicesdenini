@@ -1,6 +1,6 @@
 # Plan d'action – Site Les Délices de Nini
 
-Dernière mise à jour : 20/12/2026 (soir)
+Dernière mise à jour : 21/12/2026
 
 Légende : ✅ fait · ⏳ en cours · ⬜ à faire · 👤 à fournir ou valider par Nini
 
@@ -23,6 +23,7 @@ Légende : ✅ fait · ⏳ en cours · ⬜ à faire · 👤 à fournir ou valide
 - ✅ Domaine (OVH), DNS / HTTPS / hébergement Cloudflare, e-mail `contact@lesdelicesdenini.fr`
 - ✅ Next.js en export statique, Workers Builds, contrôles GitHub
 - ✅ Interrupteur `SITE_OUVERT` (PR #12) et aperçu permanent (PR #13)
+- ✅ Page d'attente : bouton « Commander par téléphone » retiré, seul l'e-mail reste affiché (21/12/2026)
 - ⬜ Titularité du domaine et renouvellement automatique
 - ⬜ Double authentification Cloudflare et codes de secours
 - ⏳ Boîte mail sur les appareils de Nini
