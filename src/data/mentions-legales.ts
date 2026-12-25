@@ -14,7 +14,9 @@ export const editeur = {
   /** Société uniquement : forme juridique et capital (ex. « SARL au capital de … € »). Laisser `null` sinon. */
   formeEtCapital: null as string | null,
   /** Adresse du siège ou de domiciliation. */
-  adresse: "6 impasse du 11 Novembre 1918, 69540 Irigny" as string | null,
+  // Masquée tant que Nini n'a pas accepté de publier son adresse personnelle
+  // (ou choisi une adresse de domiciliation). Obligatoire : à renseigner rapidement.
+  adresse: null as string | null,
   /** Numéro d'immatriculation : RNE pour une activité artisanale (et/ou RCS). */
   immatriculation: "SIREN 928 099 621 – Registre national des entreprises (RNE)" as string | null,
   /** Numéro de TVA intracommunautaire, si l'entreprise y est assujettie. */

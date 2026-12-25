@@ -1,6 +1,6 @@
 # Plan d'action – Site Les Délices de Nini
 
-Dernière mise à jour : 21/12/2026
+Dernière mise à jour : 25/12/2026
 
 Légende : ✅ fait · ⏳ en cours · ⬜ à faire · 👤 à fournir ou valider par Nini
 
@@ -11,7 +11,7 @@ Légende : ✅ fait · ⏳ en cours · ⬜ à faire · 👤 à fournir ou valide
 
 ## État actuel
 
-- **Production** (https://lesdelicesdenini.fr) : page d'attente « Bientôt en ligne », tant que `SITE_OUVERT = false` (`src/config/mise-en-ligne.ts`).
+- **Production** (https://lesdelicesdenini.fr) : **site complet ouvert le 25/12/2026** (`SITE_OUVERT = true`), mais **non indexé par Google** (`robots: noindex` conservé) tant que les contenus de Nini ne sont pas complets. Adresse de l'éditrice masquée dans les mentions légales en attendant l'accord de Nini.
 - **Aperçu permanent** (à partager avec Nini) : https://apercu-lesdelicesdenini.thimonierlucas69.workers.dev — branche `apercu`, réalignée sur `main` après chaque fusion (`.github/workflows/apercu.yml`).
 - **Construit :** style du site, les 5 pages du lot 1 (Bienvenue, Nos créations, Chocolats, Pâtisseries, Contact), mentions légales, confidentialité, 404, favicon.
 - **Prochaine étape :** contenus de Nini (produits, textes, réseaux), puis référencement et vérifications.
@@ -89,9 +89,11 @@ Retenu le 20/12/2026 : couleurs « Aquarelle douce » (turquoise `#92C9CA`), mis
 
 - ⬜ Responsive, navigateurs, Lighthouse, liens `tel:`, aucun « [À COMPLÉTER] », relecture par Nini
 
-## Étape 8 – Ouverture ⬜
+## Étape 8 – Ouverture ⏳
 
-- ⬜ `SITE_OUVERT = true` et retrait de `robots: noindex` — **décision de Lucas**
+- ✅ `SITE_OUVERT = true` : site ouvert au public le 25/12/2026 (décision de Lucas)
+- ⬜ Retrait de `robots: noindex` (indexation Google) quand plus aucun « [À COMPLÉTER] » — **décision de Lucas**
+- 👤 Adresse de l'éditrice (mentions légales, obligatoire) : accord de Nini pour son adresse personnelle ou adresse de domiciliation
 - ⬜ Search Console, Google Business Profile, liens sur les réseaux
 - ⬜ HSTS ; DMARC en `p=quarantine` à partir de mi-janvier 2027
 

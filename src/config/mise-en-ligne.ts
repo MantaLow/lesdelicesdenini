@@ -6,10 +6,11 @@
  * (autres branches) et le développement local affichent le site complet, pour que Nini
  * puisse le valider.
  *
- * Pour ouvrir le site au public (étape 8 du plan d'action) : passer `SITE_OUVERT` à `true`
- * (et retirer `robots: noindex` dans `src/app/layout.tsx`).
+ * Site ouvert au public le 25/12/2026 (décision de Lucas), SANS indexation Google :
+ * `robots: noindex` est volontairement conservé dans `src/app/layout.tsx` tant que les
+ * contenus de Nini ne sont pas complets. Pour revenir à la page d'attente : remettre `false`.
  */
-export const SITE_OUVERT = false;
+export const SITE_OUVERT = true;
 
 /**
  * Branche en cours de build, injectée par Cloudflare Workers Builds
