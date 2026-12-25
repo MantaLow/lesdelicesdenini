@@ -19,7 +19,8 @@ export const metadata: Metadata = {
     template: "%s – Les Délices de Nini",
   },
   description: "Des créations artisanales pour des instants gourmands.",
-  // Pas d'indexation avant la mise en ligne officielle (étape 8 du plan d'action).
+  // Site ouvert (25/12/2026) mais pas encore indexé : à retirer quand les contenus de Nini
+  // sont complets (plus aucun « [À COMPLÉTER] ») – décision de Lucas.
   robots: { index: false, follow: false },
 };
 
