@@ -17,7 +17,7 @@
     "@fontsource-variable/fraunces": "^5.3.2",
     "@fontsource-variable/nunito-sans": "^5.3.1",
     "@fontsource/caveat": "^5.3.1",
-    "lucide-react": "^1.94.0",
+    "lucide-react": "^1.96.0",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
@@ -32,7 +32,7 @@
     "sharp": "^0.35.6",
     "tailwindcss": "4.3.5",
     "typescript": "^5",
-    "wrangler": "^4.176.0"
+    "wrangler": "^4.177.0"
   },
   "engines": {
     "node": ">=22"
